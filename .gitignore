@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+
+# OS / tooling noise
+*.tmp
+*.log
+
+# Raw generations / exports (keep curated outputs)
+outputs/raw/
+images/raw/
